@@ -1,0 +1,95 @@
+.outerEditGroupChatContainer {
+  width: 100%;
+  height: 90vh;
+}
+
+.editGroupChatNavContainer {
+  height: 15vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: rgb(8 145 178);
+  color: white;
+  padding-left: 2.5rem;
+  padding-right: 2.5rem;
+}
+
+/* Navbar back button icon */
+.editGroupChatNavContainer .MuiIconButton-root {
+  padding: 0.4rem;          /* A bit more padding */
+  border-radius: 50%;       /* Circular background */
+  min-width: 20px;
+  width: auto;
+  min-height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s, transform 0.2s;
+}
+.editGroupChatNavContainer .MuiIconButton-root:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  transform: scale(1.1);
+}
+
+.editGroupChatNavContainer .MuiSvgIcon-root {
+  font-size: 1.6rem;       /* Slightly bigger */
+}
+
+
+/* Target the IconButton that wraps the ClearIcon */
+.editGroupChatTextField .MuiIconButton-root {
+  padding: 0.25rem;          /* Smaller padding for tighter button */
+  border-radius: 50%;        /* Circular background */
+  min-width: 10px;
+  min-height: 10px;
+  width: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.3s ease, transform 0.15s ease;
+}
+
+/* Clear icon itself */
+.editGroupChatTextField .MuiIconButton-root .MuiSvgIcon-root {
+  font-size: 1.2rem;          /* Suitable size for clear icon */
+  color: rgba(0, 0, 0, 0.5); /* Subtle default color */
+  transition: color 0.3s ease;
+}
+
+/* Hover effect on the IconButton: subtle background and scale */
+.editGroupChatTextField .MuiIconButton-root:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+  transform: scale(1.2);
+}
+
+/* On hover, make icon color darker */
+.editGroupChatTextField .MuiIconButton-root:hover .MuiSvgIcon-root {
+  color: rgba(0, 0, 0, 0.8);
+}
+
+
+.editGroupChatText {
+  padding-left: 1rem;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.editGroupChatTextContainer {
+  display: flex;
+  align-items: center;
+  height: 10vh;
+}
+
+.editGroupChatUserContainer {
+  height: 21vh;
+  overflow-y: auto;
+}
+
+.editGroupChatTextField {
+  height: 10vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
+}

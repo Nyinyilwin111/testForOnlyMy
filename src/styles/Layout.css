@@ -1,0 +1,61 @@
+.layout-container {
+  display: flex;
+  flex-direction: column;
+  height: 97vh;
+}
+
+.layout-body {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.layout-content {
+  flex: 1;
+  background-color: #f9fafb;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.chat-box {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-right: 15px;
+}
+
+.chat-icon {
+  width: 28px;
+  height: 28px;
+}
+
+
+/* ----- for chap app page ------ */
+
+.chat-floating-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: #00bcd4;
+  border: none;
+  border-radius: 50%;
+  width: 55px;
+  height: 55px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease, background 0.3s;
+  z-index: 9999; /* stays above everything */
+}
+
+.chat-floating-btn:hover {
+  background-color: #0097a7;
+  transform: scale(1.1);
+}
+
+.chat-icon {
+  width: 28px;
+  height: 28px;
+}

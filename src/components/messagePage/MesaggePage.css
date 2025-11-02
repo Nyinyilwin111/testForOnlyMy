@@ -1,0 +1,450 @@
+.outerMessagePageContainer {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background: #f0f2f5;
+    position: relative;
+}
+
+/* Header Styles */
+.messagePageHeaderContainer {
+    background: white;
+    padding: 12px 20px;
+    border-bottom: 1px solid #e0e0e0;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    z-index: 10;
+}
+
+.messagePageInnerHeaderContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.messagePageHeaderNameContainer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.messagePageHeaderNameContainer:first-child p {
+    margin: 0;
+    font-weight: 600;
+    color: #333;
+    font-size: 16px;
+}
+
+/* Header Icon Buttons */
+.messagePageHeaderNameContainer .MuiIconButton-root {
+    color: #666;
+    transition: all 0.2s ease;
+    width: 36px;
+    height: 36px;
+    padding: 4px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.messagePageHeaderNameContainer .MuiIconButton-root:hover {
+    background-color: rgba(102, 126, 234, 0.15);
+    color: #667eea;
+    transform: scale(1.05);
+}
+
+/* Search Field in Header */
+.messagePageHeaderNameContainer .MuiTextField-root {
+    background: #f8f9fa;
+    border-radius: 8px;
+    min-width: 250px;
+}
+
+.messagePageHeaderNameContainer .MuiOutlinedInput-root {
+    border-radius: 8px;
+}
+
+.messagePageHeaderNameContainer .MuiInputLabel-root {
+    color: #666;
+    font-size: 14px;
+}
+
+.messagePageHeaderNameContainer .MuiOutlinedInput-input {
+    padding: 10px 12px;
+    font-size: 14px;
+}
+
+/* Messages Content Area */
+.messageContentContainer {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    background: 
+        radial-gradient(circle at 15% 50%, rgba(120, 119, 198, 0.03) 0%, rgba(0, 0, 0, 0) 25%),
+        radial-gradient(circle at 85% 30%, rgba(120, 119, 198, 0.03) 0%, rgba(0, 0, 0, 0) 25%);
+}
+
+.messageContentContainer::-webkit-scrollbar {
+    width: 6px;
+}
+
+.messageContentContainer::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.messageContentContainer::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+.messageContentContainer::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Footer Styles */
+.footerContainer {
+    background: white;
+    padding: 16px 20px;
+    border-top: 1px solid #e0e0e0;
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    position: relative;
+}
+
+.footerContainer .MuiTextField-root {
+    background: #f8f9fa;
+    border-radius: 24px;
+    flex: 1;
+}
+
+.footerContainer .MuiOutlinedInput-root {
+    border-radius: 24px;
+    padding-right: 8px;
+}
+
+.footerContainer .MuiOutlinedInput-input {
+    padding: 12px 16px;
+    font-size: 14px;
+    max-height: 120px;
+    overflow-y: auto;
+}
+
+.footerContainer .MuiInputLabel-root {
+    color: #666;
+    font-size: 14px;
+    margin-left: 16px;
+}
+
+.footerContainer .MuiInputLabel-shrink {
+    margin-left: 0;
+}
+
+/* Footer Icon Buttons */
+.footerContainer .MuiIconButton-root {
+    color: #666;
+    transition: all 0.2s ease;
+    background: #f8f9fa;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    padding: 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footerContainer .MuiIconButton-root:hover {
+    background: #667eea;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* File Upload Preview */
+.telegramFilePreviewContainer {
+    display: flex;
+    gap: 12px;
+    padding: 16px 20px;
+    background: white;
+    border-top: 1px solid #e0e0e0;
+    overflow-x: auto;
+    min-height: 120px;
+}
+
+.telegramFilePreviewItem {
+    position: relative;
+    flex-shrink: 0;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+
+.telegramFilePreviewItem:hover {
+    transform: translateY(-2px);
+}
+
+.telegramPreviewImage {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.telegramFileCard {
+    width: 120px;
+    height: 120px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 8px;
+    padding: 12px;
+}
+
+.telegramFileCard p {
+    color: white;
+    font-size: 12px;
+    font-weight: 500;
+    text-align: center;
+    word-break: break-word;
+    margin: 0;
+}
+
+.previewCloseBtn {
+    position: absolute !important;
+    top: 4px;
+    right: 4px;
+    background: rgba(0, 0, 0, 0.6) !important;
+    color: white !important;
+    width: 24px !important;
+    height: 24px !important;
+}
+
+.previewCloseBtn:hover {
+    background: rgba(0, 0, 0, 0.8) !important;
+    transform: scale(1.1);
+}
+
+.previewCloseBtn .MuiSvgIcon-root {
+    font-size: 16px !important;
+}
+
+/* Emoji Picker Styles */
+.emojiOuterContainer {
+    position: absolute;
+    bottom: 80px;
+    left: 20px;
+    z-index: 1000;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.emojiOuterContainer .EmojiPickerReact {
+    --epr-emoji-size: 30px;
+    --epr-category-label-height: 30px;
+    border: none !important;
+    border-radius: 12px !important;
+}
+
+/* Material-UI Menu Customization */
+.messagePageHeaderNameContainer .MuiMenu-paper {
+    border-radius: 8px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+    border: 1px solid #e0e0e0;
+}
+
+.messagePageHeaderNameContainer .MuiMenuItem-root {
+    font-size: 14px !important;
+    padding: 12px 16px !important;
+    transition: background-color 0.2s ease !important;
+}
+
+.messagePageHeaderNameContainer .MuiMenuItem-root:hover {
+    background-color: #f8f9fa !important;
+    color: #667eea !important;
+}
+
+/* Avatar Styles */
+.messagePageHeaderNameContainer .MuiAvatar-root {
+    font-weight: 600 !important;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+/* Focus States */
+.footerContainer .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline,
+.messagePageHeaderNameContainer .MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: #667eea !important;
+    border-width: 2px !important;
+}
+
+.footerContainer .MuiInputLabel-root.Mui-focused,
+.messagePageHeaderNameContainer .MuiInputLabel-root.Mui-focused {
+    color: #667eea !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .messagePageHeaderContainer {
+        padding: 10px 16px;
+    }
+    
+    .messagePageInnerHeaderContainer {
+        gap: 12px;
+    }
+    
+    .messagePageHeaderNameContainer:first-child {
+        flex: 1;
+        min-width: 0;
+    }
+    
+    .messagePageHeaderNameContainer:first-child p {
+        font-size: 14px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+    
+    .messagePageHeaderNameContainer .MuiTextField-root {
+        min-width: 180px;
+    }
+
+    .messagePageHeaderNameContainer .MuiIconButton-root {
+        width: 32px;
+        height: 32px;
+        padding: 3px;
+    }
+    
+    .messageContentContainer {
+        padding: 16px;
+    }
+    
+    .footerContainer {
+        padding: 12px 16px;
+        gap: 8px;
+    }
+    
+    .footerContainer .MuiIconButton-root {
+        width: 36px;
+        height: 36px;
+        padding: 4px;
+    }
+    
+    .telegramFilePreviewContainer {
+        padding: 12px 16px;
+        min-height: 100px;
+    }
+    
+    .telegramPreviewImage,
+    .telegramFileCard {
+        width: 100px;
+        height: 100px;
+    }
+    
+    .emojiOuterContainer {
+        bottom: 70px;
+        left: 16px;
+        right: 16px;
+    }
+    
+    .emojiOuterContainer .EmojiPickerReact {
+        --epr-emoji-size: 25px;
+        width: 100% !important;
+    }
+}
+
+@media (max-width: 480px) {
+    .messagePageHeaderNameContainer .MuiTextField-root {
+        min-width: 140px;
+    }
+
+    .messagePageHeaderNameContainer .MuiIconButton-root {
+        width: 28px;
+        height: 28px;
+        padding: 2px;
+    }
+    
+    .footerContainer {
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+    
+    .footerContainer .MuiIconButton-root {
+        width: 32px;
+        height: 32px;
+        padding: 3px;
+    }
+    
+    .footerContainer .MuiTextField-root {
+        min-width: 200px;
+        order: 3;
+        flex: 1 0 100%;
+        margin-top: 8px;
+    }
+    
+    .telegramPreviewImage,
+    .telegramFileCard {
+        width: 80px;
+        height: 80px;
+    }
+    
+    .telegramFileCard p {
+        font-size: 10px;
+    }
+}
+
+/* Animation for new messages */
+@keyframes messageSlideIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.messageContentContainer > div {
+    animation: messageSlideIn 0.3s ease;
+}
+
+/* Custom scrollbar for message input */
+.footerContainer .MuiOutlinedInput-input::-webkit-scrollbar {
+    width: 4px;
+}
+
+.footerContainer .MuiOutlinedInput-input::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.footerContainer .MuiOutlinedInput-input::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 2px;
+}
+
+/* Disabled footer icons */
+.footerContainer .MuiIconButton-root:disabled {
+    background: #f0f0f0;
+    color: #999;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* Empty state for messages */
+.messageContentContainer:empty::before {
+    content: "No messages yet. Start the conversation!";
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    color: #666;
+    font-style: italic;
+    text-align: center;
+    padding: 20px;
+}

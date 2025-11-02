@@ -1,0 +1,282 @@
+.messageCardInnerContainer {
+    margin-bottom: 16px;
+    animation: messageAppear 0.3s ease-out;
+}
+
+@keyframes messageAppear {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Date separator */
+.date {
+    display: flex;
+    justify-content: left;
+    margin: 2px 0;
+}
+
+.dateChip {
+    height: auto !important;
+    width: auto !important;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: white !important;
+    font-weight: 500;
+    font-size: 0.8rem;
+    padding: 4px 12px;
+    box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.dateChip .MuiChip-label {
+    padding: 4px 8px;
+    white-space: nowrap;
+}
+
+/* Message row layout */
+.messageRow {
+    display: flex;
+    align-items: flex-start;
+    margin: 8px 0;
+    padding: 0 16px;
+    transition: background-color 0.2s ease;
+}
+
+.ownRow {
+    justify-content: flex-end;
+}
+
+.otherRow {
+    justify-content: flex-start;
+}
+
+/* Message bubbles */
+.ownMessage, .othersMessage {
+    max-width: 70%;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.messageChip {
+    height: auto !important;
+    width: auto !important;
+    margin-left: 0.75rem !important;
+}
+
+.ownMessage .messageChip {
+    background: linear-gradient(135deg, #dcf8c6 0%, #b9f6ca 100%) !important;
+    border-radius: 18px 18px 5px 18px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    margin-left: auto !important;
+}
+
+.othersMessage .messageChip {
+    background: white !important;
+    border-radius: 18px 18px 18px 5px !important;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e0e0e0;
+}
+
+.ownMessage .messageChip:hover,
+.othersMessage .messageChip:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Bubble container inside chip */
+.bubbleContainer {
+    padding: 2px 0;
+    margin: 0;
+    min-width: 0;
+}
+
+.senderName {
+    margin: 0 0 4px 0 !important;
+    font-size: 0.8rem !important;
+    font-weight: 600 !important;
+    color: #667eea;
+    line-height: 1.2;
+}
+
+.contentContainer {
+    margin: 0 !important;
+    font-size: 0.95rem !important;
+    line-height: 1.4;
+    color: #333;
+    word-wrap: break-word;
+    white-space: pre-wrap;
+}
+
+.timeContainer {
+    margin: 4px 0 0 0 !important;
+    font-size: 0.7rem !important;
+    color: #666;
+    text-align: right;
+    line-height: 1.2;
+}
+
+.othersMessage .timeContainer {
+    text-align: left;
+}
+
+/* Avatar styles */
+.ownAvatar, .otherAvatar {
+    width: 36px !important;
+    height: 36px !important;
+    font-weight: 600 !important;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+    flex-shrink: 0;
+}
+
+.ownAvatar {
+    background: linear-gradient(135deg, #81c784 0%, #66bb6a 100%) !important;
+    color: #fff !important;
+    margin-left: 8px !important;
+}
+
+.otherAvatar {
+    background: linear-gradient(135deg, #90caf9 0%, #64b5f6 100%) !important;
+    color: #fff !important;
+    margin-right: 8px !important;
+}
+
+.ownAvatar:hover, .otherAvatar:hover {
+    transform: scale(1.05);
+}
+
+/* File preview styles */
+.previewImage {
+    max-width: 150px;
+    max-height: 150px;
+    border-radius: 12px;
+    margin-top: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.previewImage:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.videoPreviewContainer {
+    position: relative;
+    max-width: 100%;
+    margin-top: 8px;
+}
+
+.previewVideo {
+    width: 100%;
+    max-width: 200px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    background: #000;
+}
+
+.downloadButton {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background-color: rgba(0,0,0,0.6);
+    color: white;
+    border: none;
+    padding: 6px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
+
+.downloadButton:hover {
+    background-color: rgba(0,0,0,0.8);
+    transform: scale(1.05);
+}
+
+/* File card for documents */
+.fileCard {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 16px;
+    background: white;
+    border: 2px solid #667eea;
+    border-radius: 12px;
+    text-decoration: none;
+    color: #667eea;
+    font-weight: 500;
+    margin-top: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    max-width: 300px;
+    word-break: break-word;
+}
+
+.fileCard:hover {
+    background: #667eea;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+    text-decoration: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .messageRow {
+        padding: 0 12px;
+    }
+    
+    .ownMessage, .othersMessage {
+        max-width: 85%;
+    }
+    
+    .previewImage {
+        max-width: 100px;
+        max-height: 100px;
+    }
+    
+    .previewVideo {
+        max-width: 100px;
+    }
+    
+    .fileCard {
+        max-width: 250px;
+        padding: 10px 14px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .messageRow {
+        padding: 0 8px;
+    }
+    
+    .ownMessage, .othersMessage {
+        max-width: 90%;
+    }
+    
+    .previewImage {
+        max-width: 50px;
+        max-height: 50px;
+    }
+    
+    .previewVideo {
+        max-width: 50px;
+    }
+    
+    .fileCard {
+        max-width: 200px;
+        padding: 8px 12px;
+        font-size: 0.85rem;
+    }
+    
+    .ownAvatar, .otherAvatar {
+        width: 32px !important;
+        height: 32px !important;
+    }
+}

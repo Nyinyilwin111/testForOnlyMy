@@ -1,0 +1,474 @@
+/* ----------------------
+   Outer Container
+-----------------------*/
+.outerContainer {
+    min-height: 100vh; /* safer on mobile */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Roboto', 'Segoe UI', sans-serif;
+}
+
+
+/* ----------------------
+   Inner Container
+-----------------------*/
+.innerContainer {
+    display: flex;
+    width: 100%;
+    max-width: 1400px;
+    height: 95vh;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+/* ----------------------
+   Sidebar
+-----------------------*/
+.sideBarContainer {
+    width: 320px;
+    min-width: 320px;
+    border-right: 1px solid #e0e0e0;
+    background: #f8f9fa;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    transition: width 0.3s ease, min-width 0.3s ease;
+}
+
+.sideBarInnerContainer {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    padding: 0;
+}
+
+/* ----------------------
+   Nav Bar
+-----------------------*/
+.navContainer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: white;
+    border-bottom: 1px solid #e0e0e0;
+    min-height: 72px;
+}
+
+/* ----------------------
+   User Info
+-----------------------*/
+.userInfoContainer1 {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+    flex: 0 1 auto;
+    max-width: 220px;
+    min-width: 120px;
+    overflow: hidden;
+}
+
+.userInfoContainer1:hover {
+    background-color: #f5f5f5;
+}
+
+.userInfoContainer1 p {
+    margin: 0;
+    font-weight: 600;
+    color: #333;
+    font-size: 16px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ----------------------
+   Icon Buttons (General Fix)
+-----------------------*/
+.MuiIconButton-root {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    box-sizing: border-box;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+/* Nav Icons */
+.navContainer .MuiIconButton-root {
+    color: #666;
+    margin-left: 8px;
+    width: 34px;
+    height: 34px;
+    padding: 4px;
+}
+
+.navContainer .MuiIconButton-root:hover {
+    background-color: rgba(102, 126, 234, 0.12);
+    color: #667eea;
+    transform: scale(1.08);
+}
+
+/* Search Container Icons */
+.searchContainer .MuiIconButton-root {
+    color: #999;
+    width: 30px;
+    height: 30px;
+    padding: 4px;
+}
+
+.searchContainer .MuiIconButton-root:hover {
+    color: #666;
+    background-color: rgba(0, 0, 0, 0.08);
+    transform: scale(1.05);
+}
+
+/* Search Input */
+.searchContainer {
+    padding: 16px 20px;
+    background: white;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.searchContainer .MuiTextField-root {
+    background: #f8f9fa;
+    border-radius: 8px;
+}
+
+.searchContainer .MuiOutlinedInput-root {
+    border-radius: 8px;
+}
+
+.searchContainer .MuiInputLabel-root {
+    color: #666;
+    font-size: 14px;
+}
+
+.searchContainer .MuiOutlinedInput-input {
+    padding: 12px 14px;
+    font-size: 14px;
+}
+
+/* Search Start Icon */
+.searchContainer .MuiInputAdornment-root svg {
+    font-size: 1.2rem;
+    color: #666;
+}
+
+/* ----------------------
+   Chats Container
+-----------------------*/
+.chatsContainer {
+    flex: 1;
+    overflow-y: auto;
+    background: white;
+    scrollbar-width: thin;        /* For Firefox */
+    scrollbar-color: #c1c1c1 #f1f1f1; /* thumb color, track color */
+    
+}
+
+.chatsContainer::-webkit-scrollbar {
+    width: 6px;
+}
+
+.chatsContainer::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+.chatsContainer::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+.chatsContainer::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+.chatsContainer>div {
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+    animation: fadeIn 0.3s ease;
+}
+
+.chatsContainer>div:hover {
+    background-color: #f8f9fa;
+}
+
+.chatsContainer>div.active-chat {
+    background-color: #e3f2fd;
+    border-right: 3px solid #667eea;
+}
+
+/* ----------------------
+   Messages Container
+-----------------------*/
+.messagesContainer {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    background: #f0f2f5;
+    min-width: 0;
+}
+
+/* ----------------------
+   Profile Container
+-----------------------*/
+.profileContainer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: white;
+    z-index: 10;
+    overflow-y: auto;
+}
+
+/* ----------------------
+   Material-UI Menu Customization
+-----------------------*/
+.MuiMenu-paper {
+    border-radius: 8px !important;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1) !important;
+    border: 1px solid #e0e0e0;
+}
+
+.MuiMenuItem-root {
+    font-size: 14px !important;
+    padding: 12px 16px !important;
+    transition: background-color 0.2s ease !important;
+}
+
+.MuiMenuItem-root:hover {
+    background-color: #f8f9fa !important;
+    color: #667eea !important;
+}
+
+/* ----------------------
+   Avatar Styles
+-----------------------*/
+.MuiAvatar-root {
+    font-weight: 600 !important;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+/* ----------------------
+   Focus Styles
+-----------------------*/
+.MuiOutlinedInput-root.Mui-focused .MuiOutlinedInput-notchedOutline {
+    border-color: #667eea !important;
+    border-width: 2px !important;
+}
+
+.MuiInputLabel-root.Mui-focused {
+    color: #667eea !important;
+}
+
+/* ----------------------
+   Animations
+-----------------------*/
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ----------------------
+   Loading & Empty States
+-----------------------*/
+.chatsContainer:empty::before {
+    content: "Loading chats...";
+    display: block;
+    text-align: center;
+    padding: 20px;
+    color: #666;
+    font-style: italic;
+}
+
+.chatsContainer:has(> :only-child):not(:has(.MuiDivider-root))::after {
+    content: "No chats found";
+    display: block;
+    text-align: center;
+    padding: 40px 20px;
+    color: #666;
+    font-size: 14px;
+}
+
+/* ----------------------
+   Responsive Styles
+-----------------------*/
+@media (max-width: 1024px) {
+    .innerContainer {
+        max-width: 95vw;
+        height: 95vh;
+    }
+
+    .sideBarContainer {
+        width: 280px;
+        min-width: 280px;
+    }
+}
+
+@media (max-width: 768px) {
+    .innerContainer {
+        max-width: 100vw;
+        height: 100vh;
+        border-radius: 0;
+    }
+
+    .sideBarContainer {
+        width: 220px;
+        min-width: 220px;
+    }
+
+    .messagesContainer {
+        display: none;
+    }
+
+    .messagesContainer.active {
+        display: flex;
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 20;
+    }
+}
+
+@media (max-width: 600px) {
+    .sideBarContainer {
+        width: 200px;
+        min-width: 200px;
+    }
+
+    .navContainer {
+        padding: 12px 16px;
+    }
+
+    .searchContainer {
+        padding: 12px 16px;
+    }
+
+    .userInfoContainer1 p {
+        font-size: 14px;
+        max-width: 130px;
+    }
+
+    .navContainer .MuiIconButton-root {
+        width: 30px;
+        height: 30px;
+        padding: 3px;
+        margin-left: 4px;
+    }
+
+    .navContainer .MuiSvgIcon-root {
+        font-size: 1.1rem;
+    }
+
+    .searchContainer .MuiIconButton-root {
+        width: 28px;
+        height: 28px;
+        padding: 3px;
+    }
+}
+
+/* ----------------------
+   Responsive Styles for 500px
+-----------------------*/
+@media (max-width: 500px) {
+    .sideBarContainer {
+        width: 180px;
+        min-width: 180px;
+    }
+
+    .navContainer {
+        padding: 10px 14px;
+    }
+
+    .searchContainer {
+        padding: 10px 14px;
+    }
+
+    .userInfoContainer1 p {
+        font-size: 13px;
+        max-width: 100px;
+    }
+
+    .navContainer .MuiIconButton-root {
+        width: 28px;
+        height: 28px;
+        padding: 2px;
+        margin-left: 3px;
+    }
+
+    .navContainer .MuiSvgIcon-root {
+        font-size: 1rem;
+    }
+
+    .searchContainer .MuiIconButton-root {
+        width: 26px;
+        height: 26px;
+        padding: 2px;
+    }
+}
+
+/* ----------------------
+   Responsive Styles for 400px
+-----------------------*/
+@media (max-width: 400px) {
+    .sideBarContainer {
+        width: 160px;
+        min-width: 160px;
+    }
+
+    .navContainer {
+        padding: 8px 12px;
+    }
+
+    .searchContainer {
+        padding: 8px 12px;
+    }
+
+    .userInfoContainer1 p {
+        font-size: 12px;
+        max-width: 90px;
+    }
+
+    .navContainer .MuiIconButton-root {
+        width: 26px;
+        height: 26px;
+        padding: 1px;
+        margin-left: 2px;
+    }
+
+    .navContainer .MuiSvgIcon-root {
+        font-size: 0.95rem;
+    }
+
+    .searchContainer .MuiIconButton-root {
+        width: 24px;
+        height: 24px;
+        padding: 1px;
+    }
+
+    .innerContainer {
+        flex-direction: column;
+        height: 100vh;
+    }
+}
